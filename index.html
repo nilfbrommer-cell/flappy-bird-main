@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no"
+  >
+  <title>Flappy Bird</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="wrapper">
+      <div class="header-card">
+        <h1>Flappy Bird</h1>
+        <p class="subtitle">Tap or press space to fly</p>
+      </div>
+
+      <div class="top-bar">
+        <div class="score-card" id="score">Score: 0</div>
+        <div class="score-card" id="bestScore">Best: 0</div>
+      </div>
+
+      <div id="game">
+        <div id="background-layer"></div>
+
+        <div id="bird">
+          <div class="eye"></div>
+          <div class="eye-shine"></div>
+          <div class="beak"></div>
+          <div class="wing"></div>
+          <div class="blush"></div>
+        </div>
+
+        <div class="ground"></div>
+
+        <div id="startScreen" class="overlay">
+          <div class="panel">
+            <h2>Ready?</h2>
+            <p>Tap the game or press Space</p>
+          </div>
+        </div>
+
+        <div id="gameOverScreen" class="overlay hidden">
+          <div class="panel">
+            <h2>Game Over</h2>
+            <p id="finalScoreText">Score: 0</p>
+            <button id="restartBtn">Play Again</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="mobile-hint">Best on phone: tap anywhere inside the game</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
